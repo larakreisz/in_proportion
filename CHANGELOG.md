@@ -1,7 +1,7 @@
 # Changelog
 
 ## 1.0.0
-First version, based on flutter_sfs 1.2.1 by Praween Kumar.
+First version, based on flutter_sfs 1.2.0 by Praween Kumar.
 
 Changed compared to flutter_sfs:
 - New width rule: the width used for scaling is never wider than half the window height, but at least the width of `mobileSize`. Foldables stay close to phone size, tablets scale up. Works without a reported fold (e.g. iPhone Duo)

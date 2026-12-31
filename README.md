@@ -50,7 +50,9 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return SfsInitBuilder(
-      mobileSize: const Size(411.4, 918.1), // Size(411.4, 918.1) are the measurements for Google Pixel 10 Pro. Adapt so that it matches your device!
+      // The screen you designed for, here a Google Pixel 10 Pro. Replace it with
+      // the size of your own device: MediaQuery.sizeOf(context) tells you.
+      mobileSize: const Size(411.4, 918.1),
       orientationAware: true,
       builder: (context, child) => const MaterialApp(home: HomeScreen()),
     );
@@ -95,4 +97,6 @@ The package keeps your design at the right size, but it can't create space. On v
 
 ## Credits
 
-Based on [flutter_sfs](https://github.com/praween-link/flutter_sfs) by Praween Kumar, licensed under the Apache License 2.0. See the [changelog](CHANGELOG.md) for what is different.
+`in_proportion` is based on [flutter_sfs](https://github.com/praween-link/flutter_sfs) by Praween Kumar, licensed under the Apache License 2.0.
+
+It was created to add dedicated support for foldables, which flutter_sfs does not include: designs made for phones keep their intended size on unfolded devices such as iPhone Duo. All differences are listed in the [changelog](CHANGELOG.md).
