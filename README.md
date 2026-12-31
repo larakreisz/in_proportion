@@ -99,4 +99,4 @@ The package keeps your design at the right size, but it can't create space. On v
 
 `in_proportion` is based on [flutter_sfs](https://github.com/praween-link/flutter_sfs) by Praween Kumar, licensed under the Apache License 2.0.
 
-It was created to add dedicated support for foldables, which flutter_sfs does not include: designs made for phones keep their intended size on unfolded devices such as iPhone Duo. All differences are listed in the [changelog](CHANGELOG.md).
+It was created to add dedicated support for foldables, which flutter_sfs does not include: designs made for phones keep their intended size on unfolded devices such as iPhone Duo, Google Pixel 9 Pro Fold, Samsung Galaxy Z Fold8, ... . All differences are listed in the [changelog](CHANGELOG.md).
