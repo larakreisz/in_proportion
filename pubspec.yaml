@@ -1,0 +1,26 @@
+name: in_proportion
+description: >-
+  Perfect on your Pixel, but off on a Samsung, Xiaomi or iPhone? Keeps your Flutter design in proportion on every phone, foldable and tablet. Adaptive and responsive sizes.
+version: 1.0.0
+repository: https://github.com/larakreisz/in_proportion
+publish_to: none # remove this line before publishing to pub.dev
+
+topics:
+  - adaptive
+  - responsive
+  - foldable
+  - iphone-duo
+  - tablet
+
+environment:
+  sdk: ">=3.1.0 <4.0.0"
+  flutter: ">=3.13.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
