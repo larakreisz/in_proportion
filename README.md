@@ -50,7 +50,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return SfsInitBuilder(
-      mobileSize: const Size(411.4, 918.1), // the screen you designed for
+      mobileSize: const Size(411.4, 918.1), // Size(411.4, 918.1) are the measurements for Google Pixel 10 Pro. Adapt so that it matches your device!
       orientationAware: true,
       builder: (context, child) => const MaterialApp(home: HomeScreen()),
     );
